@@ -8,7 +8,7 @@ The quest book (top left of your inventory, or its own keybind) is your travel j
 
 ## 2. Settle In
 
-Before any machine turns, you will want the basics: tools, food, a roof. Farbound's cozy side is not decoration on top, it is half the game. Farmer's Delight and the Let's Do mods turn cooking and farming into real gameplay, and the decoration chapters give your base personality. A good camp makes every expedition better.
+Before any machine turns, you will want the basics: tools, food, a roof. Farbound's cozy side is not decoration on top, it is half the game. Food especially: Farmer's Delight and a large family of cooking mods turn meals into a craft of their own, from foraged vegetables and orchard fruit to a working bakery, brewery, and vineyard. The **A Seat at the Table** chapter walks you through all of it, and the decoration chapters give your base personality. A good camp with a good kitchen makes every expedition better.
 
 ## 3. First Gears
 
@@ -27,7 +27,7 @@ The **Wide Horizons** chapter covers rails, sea, and sky. **Beyond the Sky** han
 
 ## 5. Go Somewhere
 
-The world is generated with Terralith, Tectonic, and a large structure suite. Ruins, dungeons, taverns, and stranger things are waiting. The Antique Atlas and structure compasses help with navigation, and your camera (yes, there is a working camera) lets you bring memories home. Loot in generated structures is instanced per player, so nobody can loot a dungeon empty before you get there.
+The world is generated with Terralith, Tectonic, and a large structure suite. Ruins, dungeons, taverns, and stranger things are waiting. The Antique Atlas and the Explorer's Compass help with navigation, and your camera (yes, there is a working camera) lets you bring memories home. Loot in generated structures is instanced per player, so nobody can loot a dungeon empty before you get there.
 
 ## A Few Pack Rules Worth Knowing
 
