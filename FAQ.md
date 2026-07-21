@@ -28,6 +28,9 @@ They did not. Structure loot is instanced per player (Lootr): everyone opens the
 **Do quests work in multiplayer?**
 Yes. Quest progress is shared within your team via FTB Teams.
 
+**Does the pack have voice chat?**
+Yes, Simple Voice Chat is included. On servers with the matching server mod you get proximity voice out of the box, which pairs wonderfully with shouting orders across an airship deck.
+
 **What are these plushies?**
 Collectible rewards. Meeting, taming, or defeating the world's creatures earns you their plushie counterparts. Yes, you can collect them all. Yes, your airship deserves a plushie shelf.
 
