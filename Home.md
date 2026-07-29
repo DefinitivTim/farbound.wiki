@@ -2,7 +2,7 @@
 
 > *Build your vessel. Chart the world. And always leave a light on at home.*
 
-**Farbound** is a Minecraft modpack for **1.21.1 (NeoForge)** built around **Create** and **Create: Aeronautics**. Design airships, steamships, submarines, and land vehicles, then take them out into a world that rewards the curious. Between expeditions, build a home worth returning to: a bakery, a tavern, a campfire under the stars.
+**Farbound** is a Minecraft modpack for **1.21.1 (NeoForge)** built around **Create** and **Create: Aeronautics**. Design airships, steamships, submarines, and land vehicles, then take them out into a world that rewards the curious. Between expeditions, build a home worth returning to: a workshop full of gears, a warm kitchen, a campfire under the stars.
 
 🚧 **Farbound is in active development.** Content, mods, and configs may change on the way to a stable release.
 
