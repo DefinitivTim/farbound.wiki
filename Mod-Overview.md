@@ -26,7 +26,7 @@ The Create addon family is the backbone of Farbound. **Create: Connected**, **Ir
 
 ## Structures
 
-The **YUNG's Better** series rebuilds vanilla structures, while **When Dungeons Arise**, **Dungeons & Taverns**, **Towns & Towers**, the **Epic** series (Dungeons, Villages, Witch Huts, Igloos), the **Luki's** series, and **Hopo's Better** ruins add hand-crafted destinations across every dimension. **Lootr** makes all structure loot instanced per player.
+The **YUNG's Better** series rebuilds vanilla structures, while **When Dungeons Arise**, **Dungeons & Taverns**, **Towns & Towers**, the **Epic** series, the **Luki's** series, and **Hopo's Better** ruins add hand-crafted destinations across every dimension. **Lootr** makes all structure loot instanced per player.
 
 ## Ocean Life
 
