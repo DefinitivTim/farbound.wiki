@@ -8,11 +8,11 @@ The quest book (top left of your inventory, or its own keybind) is your travel j
 
 ## 2. Settle In
 
-Before any machine turns, you will want the basics: tools, food, a roof. Farbound's cozy side is not decoration on top, it is half the game. Food especially: Farmer's Delight and a large family of cooking mods turn meals into a craft of their own, from foraged vegetables and orchard fruit to a working bakery, brewery, and vineyard. The **A Seat at the Table** chapter walks you through all of it, and the decoration chapters give your base personality. A good camp with a good kitchen makes every expedition better.
+Before any machine turns, you will want the basics: tools, food, a roof. Farbound's cozy side is not decoration on top: Farmer's Delight and its addon family turn cooking into a craft of its own, and once your machines are running, even the kitchen can be automated. The **A Seat at the Table** chapter walks you through it, and the decoration chapters give your base personality. A good camp makes every expedition better.
 
 ## 3. First Gears
 
-Your path to a vehicle starts with **Create** and a humble block of andesite. The **First Gears** chapter guides you through the Andesite Age (waterwheels, cogs, belts, presses) into the Brass Age and modern logistics. Take your time here: everything you build later, from steamships to airships, stands on these foundations.
+Your path to a vehicle starts with **Create** and a humble block of andesite. The **First Gears** chapter guides you through the Andesite Age (waterwheels, cogs, belts, presses) into the Brass Age and modern logistics. Take your time here: everything you build later, from steamships to airships, stands on these foundations. And the engineering path keeps going long after your first flight. Chapters like **Heavy Industry** and **Fuel & Fission** take your machines into steel, diesel, radar, and eventually nuclear power.
 
 ## 4. Build Something That Moves
 
