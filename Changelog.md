@@ -20,8 +20,6 @@ All notable changes to Farbound are documented here, newest version first. Alway
   - FTBQuestsOptimizer
   - more_quest_types
 
-  If you want them, install them from the extra download. The pack works without them.
-
 ### Fixed
 - The configs of Advancement Disable Mod were adjusted, so **Keep Some Inventory works again**.
 
