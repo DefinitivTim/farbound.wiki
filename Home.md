@@ -21,6 +21,7 @@
 | Play with friends or on a server | [[Multiplayer]] |
 | Fix a crash, a glitch or low FPS | [[Troubleshooting]] |
 | Get quick answers | [[FAQ]] |
+| See what changed in each version | [[Changelog]] |
 | Check what I may and may not do with the pack | [[License and Credits]] |
 
 ## What makes Farbound different

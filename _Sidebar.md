@@ -14,6 +14,7 @@
 - [[Multiplayer]]
 - [[Mod Overview]]
 - [[FAQ]]
+- [[Changelog]]
 
 **Project**
 
