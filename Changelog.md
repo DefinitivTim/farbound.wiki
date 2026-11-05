@@ -2,6 +2,273 @@
 
 All notable changes to Farbound are documented here, newest version first. Always back up your worlds before updating, see [[Installation]].
 
+## 1.2.2 (2026-11-05)
+
+*A small patch for Punchy and a tidier menu.*
+
+### 🛠️ Fixed
+- The Punchy and Punchy Moves settings are now shipped as pack files, so existing installs receive them too.
+
+### ⚙️ Config Changes
+- Punchy: new key binding "Map Look" on G, plus the shipped Punchy and Punchy Moves settings.
+- FancyMenu: the customization overlay is hidden.
+- No mod changes in this version.
+
+## 1.2.1 (2026-11-05)
+
+*A quick patch to get the scripts back on board, again.*
+
+### 🛠️ Fixed
+- The KubeJS scripts were missing from 1.2.0, so custom recipes and key bindings did not load. They are back.
+
+### 🔧 Under the Hood
+- Added recipes for recycling copycats and compacting honeycomb.
+- Updated the glider upgrade recipes.
+- No mod changes in this version.
+
+### ⚙️ Config Changes
+- KubeJS scripts are shipped with the pack again.
+
+## 1.2.0: Hearth & Hull (2026-11-05)
+
+> ⚠️ **Important:** Several mods were removed in this update, among them Construction Wand and Scribble. Their items will disappear from existing worlds. Please back up your worlds before updating.
+
+*Ahoy, Farbounders! Thirty-three new quests, more Create in the kitchen and the workshop, and a download that is half the size. Time to set sail and come home with a story or two.*
+
+### ⛵ Setting Sail
+- **33 new quests.** New stops for your journey, from the kitchen to the shipyard. Seven quests of the retired organ questline are gone.
+- **Ratatouille.** More Create-style cooking for the home kitchen.
+- **Create: Extra Casing and Simulated Copycats.** More blocks to build vessels and bases with.
+- **Create Aeronautics updates.** Toolgun 0.3.8, Transmission & Linkage 0.2.9 and Physics Gantry 1.1.1.
+- **Punchy 3.1 and Punchy Moves.** New camera options for ladders, fences, elytra and bows, off by default.
+- **Trash Cans and Copper Overthrow.** Two new additions for your base.
+- **Half the download.** The pack shrank from about 82 MB to 41 MB.
+- **Longer days.** A day now lasts 30 minutes.
+
+### 🎁 New Arrivals
+- Ratatouille, Create: Extra Casing, Aeronautics: Simulated Copycats, Create More: Parallel Pipes and Create: Advanced Optimization
+- Punchy Moves, Trash Cans, Copper Overthrow, Scholar and Offgrid
+- Bobber Detector, OptiCore, Flerovium, ThreatenGL and fuck Sable
+
+### 🔧 Under the Hood
+- Sophisticated Storage jumped from 1.6.10 to 1.6.16 and Sophisticated Core from 1.5.19 to 1.5.28.
+- Reworked quest chapters: Anchors Aweigh, Clockwork, Grand Designs, Kitchen Confidential, More Chests Moooore, Off Duty, Skyward, Survival Kit and Where It Begins.
+- Slimmed down the default files, which cut most of the download size.
+- Removed the FancyMenu changelog text.
+
+### 👋 Farewells
+- Async, Animated Hearts, Construction Wand and Scribble
+- Not Enough Animations with its EMF compat, Effect Descriptions and Sophisticated GUI
+
+### ⚙️ Config Changes
+**Server**
+- Better Days: day length is set in minutes now, 30 per day (was a 20 minute ratio).
+- Collective: commands from Serilum mods ask for confirmation first.
+- Amendments: held containers can be picked up with the offhand, with a pickup sound and extra particles.
+- Item Obliterator: the Energy and Ultimate Trash Cans are blocked.
+- Submarine hull: added Copper Overthrow lanterns.
+
+**Client defaults**
+- Flywheel: light smoothness is Tri-Linear (was Smooth).
+- Sodium Dynamic Lights: block entities no longer glow.
+- Pipes n Physics: fluid surface resolution is 16 (was 64) and the Flywheel tank visual is off.
+- Subtle Effects: some effects only appear in matching habitat biomes.
+- Dungeon Config: the title screen button is off.
+- Particle Rain: new config layout, density settings were renamed.
+
+**Resource packs**
+- Added: Fluid & Foolish 1.0.1 and HyperPunchy 2.8.
+- Removed: Bray's Zombie Overhaul, Drodi's Blazes, Drodi's Illagers and the Fresh Animations player pack.
+
+### 📦 Mod Shelf
+32 mods were updated.
+
+- **Almanac:** `1.26.10.3` → `1.26.11.1`
+- **Amendments:** `2.2.4` → `2.2.7`
+- **Balm:** `21.0.66` → `21.0.67`
+- **CC: Tweaked:** `1.120.2` → `1.121.0`
+- **Collective:** `8.68` → `8.81`
+- **Colorwheel:** `1.3.0` → `1.3.2`
+- **Create Aeronautics Physics Gantry:** `1.1.0` → `1.1.1`
+- **Create Aeronautics: Toolgun:** `0.3.6` → `0.3.8`
+- **Create Aeronautics: Transmission & Linkage:** `0.2.8` → `0.2.9`
+- **CreativeCore:** `2.13.51` → `2.13.52`
+- **Data Anchor:** `2.0.0.17` → `2.0.0.18`
+- **Entity Texture Features:** `7.2.6` → `7.2.7`
+- **Fancy World Animations:** `1.2.31` → `1.3.4`
+- **Icy's Better Horses:** `2.1.7` → `2.1.8`
+- **Immersive Melodies:** `0.8.0` → `0.8.2`
+- **IrisSearch:** `1.8.3` → `1.8.4`
+- **Ixeris:** `4.6.10` → `4.6.11`
+- **KubeJS:** `2101.7.2-build.377` → `2101.7.2-build.381`
+- **LetMeDespawn:** `1.26.10.2` → `1.26.11.1`
+- **LowDragLib2:** `2.2.44` → `2.2.45`
+- **Modonomicon:** `1.121.0` → `1.123.0`
+- **Moonlight Lib:** `3.7.2` → `3.8.1`
+- **More Culling:** `1.0.10` → `1.0.11`
+- **Optimized Block Entities:** `1.2.0` → `1.2.1-patch.1`
+- **Particle Rain:** `4.0.2` → `4.0.3`
+- **Punchy:** `3.0` → `3.1b`
+- **Reflex AntiLag:** `1.1.3` → `1.1.5`
+- **Sophisticated Backpacks:** `3.26.17` → `3.26.20`
+- **Sophisticated Core:** `1.5.19` → `1.5.28`
+- **Sophisticated Storage:** `1.6.10` → `1.6.16`
+- **Sophisticated Storage In Motion:** `0.10.36` → `0.10.38`
+- **SuperMartijn642's Core Lib:** `1.1.26` → `1.1.26a`
+
+*Fair winds and soft landings. See you in the skies!*
+*Tim*
+
+## 1.1.1fix4 (2026-10-30)
+
+*A quick patch to bring the scripts back on board.*
+
+### 🛠️ Fixed
+- The KubeJS scripts were missing from 1.1.1fix3. They are included again, so recipes, key bindings and the other Farbound scripts work as intended.
+- Shaders start switched on again for new installs, as they did before 1.1.1fix3.
+
+### ⚙️ Config Changes
+- KubeJS scripts are shipped with the pack again.
+- Iris: the preset with Complementary Reimagined and Euphoria Patches is shipped again.
+
+## 1.1.1fix3 (2026-10-29)
+
+*A small patch for a lighter first start.*
+
+### 🔧 Under the Hood
+- Shaders no longer start switched on for new installs. You can still turn on Complementary Reimagined with Euphoria Patches in the video settings.
+- No mod changes in this version.
+
+### ⚙️ Config Changes
+- Iris: the preset that enabled shaders by default is no longer shipped.
+- Distant Horizons: the shipped config is gone again, so it falls back to its own defaults.
+
+## 1.1.1fix2 (2026-10-29)
+
+*Another small step to keep things steady.*
+
+### 🛠️ Fixed
+- Rolled back Player Animation Library to 1.1.6.
+- Removed an obsolete glider script left over from older installs. Glider slot tags are now handled in one place.
+
+### ⚙️ Config Changes
+- No config changes in this version.
+
+### 📦 Mod Shelf
+**Downgraded**
+- **Player Animation Library:** `2.0.4` → `1.1.6`
+
+## 1.1.1fix (2026-10-29)
+
+*A quick patch to get your key bindings and Distant Horizons settings in order.*
+
+### 🛠️ Fixed
+- Old key binding scripts from earlier versions could fight with the new defaults. They are cleared now, and the Farbound key bindings apply once more after this update.
+- The Distant Horizons config was missing from 1.1.1. It is back.
+
+### ⚙️ Config Changes
+- Distant Horizons: generator plan is Surface Then Chunks (was disabled) and the low memory warning on startup is off.
+- Key bindings: the one-time apply marker was raised so everyone gets the latest defaults.
+
+## 1.1.1: Eyes on the Horizon (2026-10-29)
+
+> ⚠️ **Important:** Several content mods were removed in this update. Their items and blocks will disappear from existing worlds. Please back up your worlds before updating. Your key bindings are also set to the new Farbound defaults once after updating.
+
+*Ahoy, Farbounders! Radar sees further, the pack carries fewer extras, and your update notes now show up in game. Time to scan the skies and head out.*
+
+### ⛵ Setting Sail
+- **Create: Radar 5.0.** A big step up: Sable ships show up as silhouettes on the radar, there is a new targeting computer for cannon auto-fire, chaff, and volume sliders for the radar sounds.
+- **Update notes in game.** Modpack Update Checker tells you when a new version is out and shows what changed.
+- **One home for key bindings.** Vehicles, horses, voice chat, pings and more now follow a single set of Farbound defaults.
+- **Leaner pack.** Sixteen mods are gone, among them Async Particles, Chunky, BBE and Create: Copper and Zinc.
+- **Smoother servers.** ServerCore is now switched on with a lower monster cap.
+- **Fresh looks for mobs.** New resource packs for zombies, illagers and blazes.
+- **Icy's Better Horses 2.1.7.** Horses can plough, take a "wander" dismount command and show ability banners.
+
+### 🎁 New Arrivals
+- Just Enough Items with JEI Optimizer and IrisSearch
+- Modpack Update Checker, Raise Sound Limit Simplified, Cubes Without Borders, Nowheel and Reflex AntiLag
+- Battle Music, Animated Hearts, Corn Expansion, Create Furnace Lava Adapter and Simply Create Model
+- Optimized Block Entities is back
+- New resource packs: Bray's Zombie Overhaul 1.5, Drodi's Blazes 1.4.1, Drodi's Illagers 5.3.2 and Fresh Weapons and Tools Compat
+
+### 🔧 Under the Hood
+- Enhanced Celestials 2 now runs on its Core module instead of Default Lunar Events.
+- Reworked the REMI stack groups, about 100 files fewer than before.
+- Five quests that belonged to removed mods are gone, six chapters were adjusted and Corner Cafe is now Cafe Corner.
+- Update notes now come from Modpack Update Checker instead of the FancyMenu screen.
+
+### 👋 Farewells
+- Async Particles, BBE, Chunky, Dynamic Sound Culling, Particle Interactions, Chunk Activity Tracker, Does It Tick and SSRD
+- Create: Copper and Zinc (its Asurine and Veridium recipes stay), Molten Metals, Pipe Organs, Visual Workbench, Peaceful Moon 2, In Control and Supplemental Patches
+- Sable Photomancy
+
+### ⚙️ Config Changes
+**Server**
+- ServerCore is now active: villager lobotomizing and dynamic performance checks are on, the monster cap is 50 (was 70), and Friends & Foes Glares and Rascals have their own caps. This also clears the config warning about Glares.
+
+**Client defaults**
+- Sodium Extra: cloud height override is on at 319, system and tutorial toasts are off.
+- VanillaBackport: falling leaves and the sheep wool undercoat are off.
+- Soft Imprints: imprint model contact is off.
+- Punchy: new camera animations option, on by default.
+- Distant Horizons: the config file was dropped in this version and returns in 1.1.1fix.
+
+**New options from updated mods**
+- Create Radar: targeting computer, chaff, Sable silhouette and radar sound settings.
+- Amendments: pets follow teleports, bubble columns pass through grates.
+- Icy's Better Horses: ploughing, dismount command, radial style and ability banners.
+- Foundation: attribute icons. Sophisticated Inventory Interactions: sort button offset for the decoration table.
+- Collective: the mob drop loop setting is gone.
+
+**Resource packs**
+- Added: Bray's Zombie Overhaul 1.5, Drodi's Blazes, Drodi's Illagers 5.3.2, Fresh Weapons and Tools Compat.
+- Removed: Fresh Animations with its extensions and compat packs, Beautiful Enchanted Books, the Create Simple Storage packs, Vocal Villagers and the Fresh Flower Pots packs.
+
+### 📦 Mod Shelf
+37 mods were updated.
+
+- **Amendments:** `2.2.0` → `2.2.4`
+- **Better End:** `21.0.38` → `21.0.39`
+- **Better Nether:** `21.0.29` → `21.0.30`
+- **C2ME:** `0.4.0-alpha.0.123` → `0.4.0-alpha.0.124`
+- **Cinematic Respawn:** `1.4.1` → `1.4.3`
+- **Collective:** `8.62` → `8.68`
+- **Create Encased:** `1.10.0` → `1.10.0-fix1`
+- **Create Flight Control:** `0.7.7` → `0.8.3`
+- **Create Lazy Tick:** `2.7.31-6.0.10` → `2.7.33-6.0.10`
+- **Create Radar:** `0.4.9.4` → `5.0.3`
+- **Enhanced Celestials 2:** Default Lunar Events `2.0.1.3` → Core `2.0.3.3`
+- **Envelope:** `0.8.0` → `0.8.1`
+- **ExtraLib:** `3.2.2` → `3.3.1`
+- **Friends & Foes:** `5.0.3` → `5.0.4`
+- **Fzzy Config:** `0.7.7` → `0.7.7+fix1`
+- **Hexalia:** `1.3.8.1` → `1.3.8.2`
+- **Icy's Better Horses:** `2.1.4` → `2.1.7`
+- **LDLib2:** `2.2.42` → `2.2.44`
+- **ModernFix:** `5.27.26` → `5.27.27`
+- **Modonomicon:** `1.120.7` → `1.121.0`
+- **Nature's Spirit:** `2.3.1` → `2.3.2`
+- **Platform:** `1.4` → `1.4.2`
+- **Player Animation Library:** `1.1.6` → `2.0.4`
+- **Polytone:** `5.2.0` → `5.3.4`
+- **Punchy:** `2.8g` → `3.0`
+- **Puzzles Lib:** `21.1.65` → `21.1.66`
+- **Random Optimization:** `1.7.5` → `1.7.6`
+- **REMI:** `4.7.12` → `4.8.1`
+- **Sodium Extra:** `0.9.4` → `0.9.5`
+- **Sophisticated Backpacks:** `3.26.14` → `3.26.17`
+- **Sophisticated Core:** `1.5.17` → `1.5.19`
+- **Sophisticated Inventory Interactions:** `0.1.14` → `0.1.15`
+- **Sophisticated Storage:** `1.6.8` → `1.6.10`
+- **SuperMartijn642's Core Lib:** `1.1.25` → `1.1.26`
+- **The Lead Age:** `1.2.0` → `1.2.1`
+- **VanillaBackport:** `1.2` → `1.2.2`
+- **WorldWeaver:** `21.0.29` → `21.0.30`
+
+*Fair winds and soft landings. See you in the skies!*
+*Tim*
+
 ## 1.1.0fix (2026-10-22)
 
 *A quick patch to keep your airships where you parked them.*
