@@ -9,24 +9,27 @@ Minecraft **1.21.1** on **NeoForge**. Fabric, Forge and Bedrock are not supporte
 On [Modrinth](https://modrinth.com/modpack/farbound). There is no other official download.
 
 **Is the pack released?**
-Farbound 1.0.0 was released on 9 October 2026. The pack keeps receiving updates, and the quest book keeps growing. Back up your worlds before updating.
+Farbound was first released on 9 October 2026 and is available on Modrinth. The pack keeps receiving updates, and the quest book keeps growing. Back up your worlds before updating.
 
 **Is it only about airships?**
-No. Airships are the heart, but ships, submarines, trains and land vehicles are just as welcome. See [[Vehicles]].
+No. Airships are the heart, but boats, submarines, trains, cars and rockets are just as welcome, and a cozy home is a core of the pack. See [[Vehicles]] and [[Home and Kitchen]].
 
 **Where do I report bugs or give feedback?**
-On the [issue tracker](https://github.com/DefinitivTim/farbound/issues/new/choose). For performance issues, please include specs, allocated RAM and whether Distant Horizons or shaders were active.
+On the [issue tracker](https://github.com/DefinitivTim/farbound/issues/new/choose). For performance issues, please include specs, allocated RAM and whether shaders were active.
 
 ## Gameplay
 
 **Where is my elytra?**
-Gone, and on purpose. Farbound is about vehicles you build yourself. Strapping on wings would skip the entire journey. Build an airship instead, it is roomier anyway.
+Gone, and on purpose. Farbound is about vehicles you build yourself. Strapping on wings would skip the entire journey. A paraglider gets you off cliffs, and an airship is roomier anyway. See [[Your First Airship]].
+
+**Where is the quest book?**
+The quest mods are downloaded on the first launch. If you skipped that step, see [[Installation]].
 
 **Why don't I get advancements?**
 Vanilla advancements are disabled. The quest book replaces them with quests that fit the pack, including reworked versions of the classic milestones.
 
 **I died. Where is my stuff?**
-You keep part of your inventory on death. The rest drops where you fell, so the trip back is still worth it.
+You keep most of what you carry. The contents of your backpacks spill onto the ground where you fell and wait there for ten minutes, so hurry back.
 
 **Someone looted the dungeon before me!**
 They did not. Structure loot is instanced per player (Lootr). Everyone opens their own version of each chest.
@@ -46,10 +49,13 @@ Collectible rewards. Meeting, taming or defeating the world's creatures earns yo
 No. The first launch sets up mods and compiles assets, which takes a while. Later launches are much faster.
 
 **My airship looks broken with shaders.**
-Known issue: Create: Aeronautics has rendering problems with Iris shaders on moving contraptions. Try without shaders. See [[Troubleshooting]].
+Known issue: Create: Aeronautics has rendering problems with Iris shaders on moving vessels. Try without shaders. See [[Troubleshooting]].
 
-**Why is Distant Horizons off?**
-It is memory hungry, so it ships disabled to keep the pack friendly to modest hardware. How to enable it is on [[Performance and Settings]].
+**Is Distant Horizons included?**
+No, not anymore. It was removed from the pack, so the RAM recommendation is 8 GB for everyone.
+
+**How do I update without losing my world?**
+Back up, read the changelog, update through your launcher. Details on [[Updating]].
 
 **Can I add or remove mods?**
 For your own private use, sure. Added mods are outside what is tested, so please reproduce bugs on an unmodified pack before reporting them. Updates may overwrite your changes.
