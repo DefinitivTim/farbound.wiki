@@ -1,56 +1,64 @@
 # Vehicles
 
-Vehicles are the heart of Farbound. This page gives an overview of what you can build and which parts of the pack support it. For the step-by-step path, follow the quest chapters named below, see [[Questlines]].
+Vehicles are the heart of Farbound. In this pack anything you build can become a real, physical vessel: it has weight, it tilts, it drifts in the wind, and you can walk around on it while it moves. Airships, boats, cars and rockets all start the same way, with the Physics Assembler.
+
+This page gives an overview. For the step-by-step path, follow the quest chapters named below, see [[Questlines]]. Brand new to flying? Start with [[Your First Airship]].
 
 ## Air
 
-**Create: Aeronautics** (running on the **Sable** physics engine) lets you assemble airships and flying machines that are fully walkable while in flight. Your deck is your base.
+**Create: Aeronautics**, running on the **Sable** physics engine, lets you build airships and flying machines that stay fully walkable in flight. Your deck is your base.
 
-Chapter: **Wide Horizons**.
+Chapter: **Skyward**, in two halves:
 
-Useful additions in the pack:
-
-- Extra parts and structures for builders (Aeroworks and friends).
-- Placeable wheels, rope connectors and hose connectors for ground handling and logistics.
-- Automated logistics, so cargo can move without you.
-- A preflight checklist and wind sound to make flying feel like flying.
-- Camera sync and propeller blur for a smoother picture.
+- **The basics of flight:** balloons and hot air burners, propellers and engines, steering wheels and throttle levers, sails, sensors for a redstone autopilot, mooring ropes and docking connectors.
+- **Ground Control:** the shipyard. Control desks with yokes, joysticks and pedals, turpentine and ion thrusters, wings, flight computers with altitude and attitude hold, recorded routes, airship stations and whole fleets on one logistics screen.
 
 Tips:
 
 - **Start small.** A compact, well balanced ship teaches you more than a huge one.
-- **Elegant beats enormous.** Physics contraptions cost real CPU time, see [[Performance and Settings]].
-- **Shaders and moving airships do not always get along**, see [[Troubleshooting]].
+- **Read the Contraption Diagram** before every maiden voyage. It shows mass, center of mass, lift and thrust, and warns you about missing parts.
+- **Elegant beats enormous.** Physics vessels cost real CPU time, see [[Performance and Settings]].
+- **Shaders and moving vessels do not always get along**, see [[Troubleshooting]].
 
 ## Sea
 
-Steamships cross the ocean surface, submarines dive into the deep. Wakes trail behind your hull.
+Rowing boats leave real wakes. Ships get rudders, boat engines, anchors and buoys. Submarines dive with ballast tanks, and a handheld Seaglide pulls you through the water when you leave the hull.
 
-Chapter: **Uncharted Waters** (High Seas for ships, Deep Seas for submarines).
-
-Hybrid Aquatic and the Seven Seas structures make the water worth exploring.
+Chapter: **Anchors Aweigh**, which also holds the fishing quests, see [[Home and Kitchen]].
 
 ## Land
 
-Rails and wheels get you across solid ground: trains for fixed routes, land vehicles for everything else. Train signalling, navigation and threaded train ticking are part of the pack, and seats for your contraptions are available.
+- **Trains:** stations, signals, schedules and a navigator that plans routes across your network.
+- **Cars and trucks:** wheel mounts and tires up to monstrous sizes, sticky tires that grip slopes, caterpillar tracks and tunnel boring machines.
+- **Roller coasters:** real physics coasters with launches and loops.
+- **Horses:** breeds with their own strengths, gaits from walk to gallop, armor, carts, plows and seeders.
 
-Chapter: **Rails and Roads**. If you prefer living engines, the **Hoofbeats** chapter covers horses and riding gear.
+Chapter: **Overland**.
 
 ## Space
 
-Late in the pack, rockets take you off-world. Mine the materials, build a multi-stage rocket, launch it, and see how far your boots can take you.
+Late in the pack, mine titanium, build a multi-stage rocket and leave the planet. The Moon and Mars are waiting, and a base up there is a project of its own.
 
-Chapters: **Beyond the Sky** and **Escape Velocity**.
+Chapter: **Final Frontier**.
 
 ## Weapons
 
-Cannons and ordnance for warships and airships are part of the engineering side, and the **Broadside** chapter collects them. Whether you use them is up to you.
+Cannons, autocannons, rockets, bombs and radar for warships and airships. Big cannons are cast from molten metal, from cast iron up to nethersteel. Whether you use them is up to you, and on servers the server's rules come first.
+
+Chapter: **Broadside**.
+
+## Fuel and logistics
+
+- A fuel pump with a hose fills tanks and vehicles, and the hose stays attached to flying vessels as they move.
+- Hose connectors carry fluids, items and power between separate vessels, for mid-air refueling or a cargo barge.
+- Backpacks and storage that travel along on your vessels are covered in **No More Chests**.
 
 ## Controls and comfort
 
-- Create Tweaked Controllers add controller support for steering.
-- Seats can be bolted onto your contraptions, so friends can ride along.
+- Gamepads with analog sticks and triggers work through the tweaked controllers.
+- Seats can be bolted onto your vessels, so friends can ride along.
+- Nameplates give every ship its name. Every proper ship has one.
 
 ## Building and server etiquette
 
-If you play on a server, keep an eye on the server's rules for contraptions, parking and chunk loaders. Large or numerous contraptions cost everyone performance, see [[Multiplayer]].
+If you play on a server, keep an eye on the server's rules for vessels, parking and chunk loaders. Large or numerous vessels cost everyone performance, see [[Multiplayer]].
