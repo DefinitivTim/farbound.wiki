@@ -2,7 +2,7 @@
 
 ## License summary
 
-Farbound's own content (curation, configuration files, custom scripts and original assets) is **All Rights Reserved**, © 2026 Tim Müllejans.
+Farbound's own content (curation, configuration files, custom scripts and original assets) is **All Rights Reserved**, © 2026 DefinitivTim.
 
 **You may:**
 
