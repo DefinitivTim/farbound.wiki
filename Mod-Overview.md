@@ -1,6 +1,6 @@
 # Mod Overview
 
-Farbound is a curated pack of around 500 mods and libraries. Every one earns its place by serving the theme (vehicles, exploration, coziness) or by keeping the pack running. This page gives an overview by category. The full, versioned list is always on the [Modrinth project page](https://modrinth.com/modpack/farbound).
+Farbound is a curated pack of more than 500 mods and libraries. Every one earns its place by serving the theme (vehicles, home, exploration) or by keeping the pack running. This page gives an overview by category. The full, versioned list is always on the [Modrinth project page](https://modrinth.com/modpack/farbound).
 
 ## The core
 
@@ -8,63 +8,66 @@ Farbound is a curated pack of around 500 mods and libraries. Every one earns its
 |---|---|
 | **Create** | The mechanical foundation: kinetics, contraptions, logistics |
 | **Sable** | Physics engine, required by Aeronautics |
-| **Create: Aeronautics** | Airships and flying machines, the heart of the pack |
+| **Create: Aeronautics** | Physical vessels that fly, sail and roll, the heart of the pack |
 
 Aeronautics, Sable and Create need matching versions. That is why you update the pack as a whole and never swap one of them by hand.
 
-Around Aeronautics sits an ecosystem of addons: **Aeroworks** for extra parts, automated logistics, placeable wheels, rope and hose connectors, camera sync, propeller blur, wind sound and a preflight checklist.
+## Flight
+
+Around Aeronautics sits a whole ecosystem: **Create: Simulated** and **Aeroworks** for extra parts, **Create Propulsion** for thrusters and wings, **Create Flight Control** for flight computers, autopilot and navigation, plus automated logistics, placeable wheels, rope and hose connectors, a toolgun, a preflight checklist, wind sound, propeller blur and camera sync. See [[Your First Airship]].
+
+## Sea and land
+
+- **Sea:** Create: Aquatic Ambitions, Create: Submarine, Wakes for water trails.
+- **Land:** Steam 'n' Rails and the Railways Navigator for trains, threaded train ticking, tires and tracks for cars and tanks, Simulated Coasters for roller coasters, Create Tweaked Controllers for gamepads, Icy's Better Horses.
+- **Space:** Cosmonautics with its Mars and Deep Air addons for rockets and planetary travel.
+
+See [[Vehicles]].
 
 ## The Create workshop
 
-The Create addon family is the backbone of the pack. **Create: Connected**, **Ironworks**, **Deco**, **Framed**, **Compressed**, **Encased** and **Copycats+** expand the building side. **Factory Logistics**, **Compatible Storage** and **Vibrant Vaults** grow your logistics. **Diesel Generators** and **Create: Nuclear** scale your power. **Big Cannons**, **Radar**, **Numismatics**, **Central Kitchen** and more round out the collection. If it spins, pumps or ticks, there is probably an addon for it here.
-
-## Vehicles beyond the sky
-
-- **Sea:** Create: Aquatic Ambitions (ships), Create: Submarine (submarines), Wakes (water trails).
-- **Land:** trains with threaded ticking and a railway navigator, coaster and furniture seats, tweaked controllers, Icy's Better Horses.
-- **Space:** Cosmonautics and its expansions for rockets and planetary travel.
-- **Chunk loading:** Create Power Loader, for contraptions that must keep running.
+The Create addon family is the backbone of the pack. **Create: Connected**, **Ironworks**, **Deco**, **Framed**, **Compressed**, **Encased** and **Copycats+** expand the building side. **Factory Logistics**, **Compatible Storage**, **Vibrant Vaults** and **Hypertube** grow your logistics. **Create: Power Grid**, **Diesel Generators** and **Create: Nuclear** scale your power, **Modern Tech** and **CC: Tweaked** bring computers. **Big Cannons**, **Warnautics**, **Radar**, **Numismatics**, **Western Pump** and more round it out. If it spins, pumps or ticks, there is probably an addon for it here.
 
 ## World generation
 
-**Terralith** and **Tectonic** shape vast, dramatic continents. **Better Nether** and **Better End** overhaul the other dimensions. **Supplementaries** and **Amendments** polish the vanilla side, and **Spelunkery** keeps the underground interesting. Falling trees actually fall, thanks to **Tree Physics**.
+**Terralith** and **Tectonic** shape vast continents, **Oh The Biomes We've Gone** and **Nature's Spirit** add biomes and villages. **Better Nether** and **Better End** overhaul the other dimensions. **Supplementaries** and **Amendments** polish the vanilla side, **Spelunkery** keeps the underground interesting, and trees fall when you cut them.
 
 ## Structures
 
-The **YUNG's Better** series rebuilds vanilla structures, while **Dungeons Arise** (with **Seven Seas**), **Dungeons & Taverns**, the **Epic** series, the **Luki's** series and **Hopo's Better** ruins add hand-crafted destinations across the dimensions. **Lootr** makes structure loot instanced per player.
+The **YUNG's Better** series rebuilds vanilla structures, while **Dungeons Arise** (with **Seven Seas**), **Dungeons & Taverns**, the **Epic** series, the **Luki's** series and **Hopo's Better** ruins add destinations across the dimensions. **Lootr** makes structure loot instanced per player. See [[Exploration]].
 
-## Ocean life
+## Creatures
 
-**Hybrid Aquatic** fills the seas with life, and the Seven Seas structures add shipwrecks and underwater dungeons worth diving for.
+**Friends & Foes**, **Flowery Mooblooms**, **Wilder Nature**, **Hybrid Birds** and **Hybrid Aquatic** add life to land, sky and sea. **Creeper** and **Enderman Overhaul** give old enemies biome-specific looks, **Enhanced Celestials** brings lunar events, and **Plushie Buddies** turns every creature into a collectible.
 
-## Cozy: kitchen, farm and tavern
+## Home: farm, kitchen and bar
 
-**Farmer's Delight** anchors the kitchen, with a family of addons expanding the menu from orchard fruit to otherworldly dishes. The **Let's Do** series adds bakery, brewery, vinery, herbal brews, cheese, beach party drinks and more, and **Kaleidoscope** adds cookery and a full tavern. Because this is a Create pack, the kitchen automates beautifully with **Central Kitchen**, **Create: Food** and **AutoChef's Delight**.
+**Farmer's Delight** anchors the kitchen, with a family of addons expanding the menu. **Hands-On Delight** lets you cook by hand, **Brewin' And Chewin'** adds fermenting, **Youkai's Feasts** adds new dishes and utensils. The **Let's Do** series brings farm and charm, bakery, brewery, vinery, herbal brews, alpine cheese, a beach party and furniture. **Starcatcher** makes fishing a hobby of its own. Because this is a Create pack, the kitchen automates with **Create Central Kitchen**, **AutoChef's Delight** and **Slice and Dice**. See [[Home and Kitchen]].
 
-## Cozy: building and atmosphere
+## Home: building and hobbies
 
-Furniture (**Handcrafted**, the **Macaw's** series, seats you can bolt onto contraptions), block variety (**Chipped**), photography (**Exposure**, with polaroids), instruments (**Immersive Melodies**, **Pipe Organs**), sleeping out (**Comforts**), plushies of the world's creatures, and an ambient audio stack (**Ambient Sounds**, **Sound Physics Remastered**, falling leaves and particle effects).
+Furniture from **Handcrafted**, the **Macaw's** series, **Let's Do Furniture** and **Interiors**, timber frames from **Hearth and Timber**, pottery, **Beautify**, **Chipped** for block variety, photography with **Exposure** (and polaroids), instruments with **Immersive Melodies**, sleeping bags and hammocks from **Comforts**, folk witchcraft from **Hexalia**, and an ambient audio stack with **Ambient Sounds** and **Sound Physics Remastered**.
 
-## Creatures and company
+## Survival and comfort
 
-**Friends & Foes** and **Flowery Mooblooms** add life to the world. **Creeper** and **Enderman Overhaul** give old enemies biome-specific looks, and **Enhanced Celestials** brings special lunar events. **Hexalia** adds folk witchcraft.
+**Sophisticated Backpacks** and **Sophisticated Storage** (with storage in motion), paragliders, hammers that mine 3x3, vein mining, seats on stairs and slabs, **Keep Some Inventory** and **Extreme Sound Muffler**.
 
 ## Exploration and navigation
 
-**Antique Atlas** (the map as an item), **Explorer's Compass**, **Nature's Compass**, **Traveler's Titles** and, optionally, **Distant Horizons**, see [[Performance and Settings]].
+**Antique Atlas** (the map as an item), **Explorer's Compass**, **Nature's Compass**, **Traveler's Titles** and **Spyglass Improvements**.
 
 ## Multiplayer
 
-**Simple Voice Chat** for proximity voice, **FTB Teams** for shared quest progress, **Pings** for pointing at things and instanced loot so nobody fights over chests. See [[Multiplayer]].
+**Simple Voice Chat** for proximity voice, **FTB Teams** for shared quest progress, **Pings** for pointing at things, and instanced loot so nobody fights over chests. See [[Multiplayer]].
 
 ## Quests and progression
 
-**FTB Quests** with extensions, plus **KubeJS** and **CraftTweaker** for recipe integration across the pack. **ComputerCraft** adds programmable computers for the curious.
+**FTB Quests** with extensions (downloaded on first launch, see [[Installation]]), plus **KubeJS** and **CraftTweaker** for recipe integration across the pack.
+
+## Made for Farbound
+
+A few small mods are written for the pack by its author: **Duct Tape**, **Fanfare**, **Greased Gears**, **Tab Tailor** and **Turncoat**.
 
 ## Performance and polish
 
-A full optimization stack: **Sodium**, **Lithium**, **ModernFix**, **C2ME**, **FerriteCore**, **EntityCulling**, **ImmediatelyFast** and more, plus **Iris** for shader support (with caveats, see [[Troubleshooting]]) and quality-of-life mods like **EMI** (recipe browser) and **Jade** (block info).
-
-## Disabled by default
-
-A few mods ship in the pack but are switched off, because they cost a lot or clash with something else: **Distant Horizons** and **Atmospherics**. See [[Performance and Settings]].
+A full optimization stack: **Sodium**, **Lithium**, **ModernFix**, **C2ME**, **FerriteCore**, **EntityCulling**, **ImmediatelyFast** and more, plus **Iris** for shader support (with caveats, see [[Troubleshooting]]) and quality-of-life mods like **EMI** (recipe browser) and **Jade** (block info). See [[Performance and Settings]].
