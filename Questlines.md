@@ -1,76 +1,78 @@
 # Questlines
 
-Farbound's quest book is written as a travel journal and a gentle guide, not a checklist. Chapters unlock naturally, most side content is available from the start, and rewards celebrate milestones instead of gating them.
+Farbound's quest book is written as a travel journal and a gentle guide, not a checklist. It has well over a thousand quests in six groups. Chapters unlock naturally, most side content is open from the start, and rewards celebrate milestones instead of gating them.
 
-> The quest book keeps growing with updates. Depending on your pack version, a few of the chapters below may not be in your game yet.
+> The quest book needs a few extra mods that you download on the first launch, see [[Installation]]. It keeps growing with updates, so your version may differ slightly from this page.
 
-## Getting started
-
-| Chapter | What it covers |
-|---|---|
-| **Where it Begins** | Your welcome to Farbound: first equipment, overworld landmarks and replacements for the classic advancements. |
-| **Little Helpers** | Small quality-of-life features you might otherwise miss. |
-| **Where are my Plushies?** | The collection chapter. Meeting, taming or defeating the world's creatures earns you their plushie counterparts. |
-
-## Engineering
+## The journey
 
 | Chapter | What it covers |
 |---|---|
-| **First Gears** | The Create fundamentals, from the Andesite Age through the Brass Age to modern logistics. Everything else builds on it. |
-| **Smoke and Steel** | Steel and the wider Create addon family: industry, transport, chunk loading, automation, decoration, casting and contraption mechanics. |
-| **Live Wire** | Electronics and power, from the first copper wire to circuits, generation and distribution. |
-| **Fuel & Fission** | Energy at scale. Strike oil, refine diesel, build engines and eventually tame the atom. |
-| **Hello, World** | Real programmable computers, robots and how to connect them to your machines. |
-| **Future Shock** | The futuristic endgame: exotic materials, optics, holograms, navigation beacons and warp travel. |
-| **Broadside** | Cannons, ordnance and armament for warships and airships. |
+| **Where it Begins** | The Overworld: first nights, first iron, the first trip underground. Everything starts here. |
+| **Little Helpers** | The house rules of Farbound and the small tricks you might otherwise miss. Read it once. |
+| **Through the Flames** | The Nether, reshaped: fortresses and bastions, new biomes, nether metals and a kitchen that runs hot. |
+| **Edge of the World** | The End: from the stronghold to the outer islands, the dragon, the End cities, alien forests and the rarest metals. |
 
-## Travel
+## Setting Out
 
 | Chapter | What it covers |
 |---|---|
-| **Wide Horizons** | The heart of the pack: your first airship and the skies. |
-| **Uncharted Waters** | Ships on the surface, submarines in the deep. |
-| **Rails and Roads** | Trains, land vehicles and everything that stays on wheels or rails. |
-| **Hoofbeats** | Living companions: horses of many breeds, riding gear and carts. |
-| **Beyond the Sky** | Astronomy, rocketry and the road to other planets. |
-| **Escape Velocity** | Mine titanium, build a multi-stage rocket, reach the Moon and found a base there. |
+| **Backpacker** | Backpacks that grow with you, and their upgrades. |
+| **No More Chests** | Storage for the base and storage that travels on your vessels. |
+| **Menagerie** | Meet the creatures of Farbound. Every encounter earns a soft souvenir: a plushie. |
+| **Nice to Have** | Handy and silly gadgets: quivers, slingshots, flutes, lucky charms, bubble blowers. |
 
-## A seat at the table
-
-The food chapters are sorted by theme, so every craft has room to breathe.
+## Gears and Grease
 
 | Chapter | What it covers |
 |---|---|
-| **From the Ground Up** | From field to pantry: farming, foraging and storage. |
-| **Prep Work** | The tools and stations you will cook with. |
-| **Dinner Is Served** | The menu itself, from home cooking to dishes from every dimension. |
-| **Loafing Around** | The bakery: bread, cakes and sweets. |
-| **Hops and Dreams** | Beer, from hops and grain to a festival hall. |
-| **Grape Expectations** | Wine, from vineyard to cellar. |
-| **Leaf and Bean** | Tea and coffee, the alcohol-free corner. |
-| **Last Orders** | The tavern: spirits, cocktails and the bar itself. |
-| **The Big Cheese** | Alpine cheese, from milk to a full cheese table. |
+| **Clockwork** | Rotation and stress, the Andesite Age and the Brass Age. Everything mechanical starts here. |
+| **Big Iron** | New metals, molten casting, smarter gearboxes and the wider Create family. |
+| **Broadside** | Cannons, autocannons, rockets, bombs and radar. Firepower with rules attached. |
+| **Supply Chain** | Packages, warehouses and the post, then money, shops and delivery contracts. |
+| **Megawatt** | Electricity, oil, diesel engines and the atom. Power for everything you build. |
+| **Bleeding Edge** | Real computers, programmable robots, holograms, ship minds and gates that fold space. |
 
-## Home and hobby
+## Vessels
 
 | Chapter | What it covers |
 |---|---|
-| **Through the Lens** | Photography. Craft a camera, develop film and fill your album with moments from your travels. |
-| **Pack Your Bags** | Storage from wearable backpacks to networked warehouses, including storage that travels on your vehicles. |
-| **Home Improvement** | Decoration workbenches and thousands of block variants for builders. |
-| **Play Something** | Eleven instruments to play by hand, alone or together. |
-| **Toil and Trouble** | Folk witchcraft: herbs, potions, rituals and the robes to match. |
+| **Skyward** | The heart of Farbound: your first airship, then cockpits, thrusters, autopilots and a proper shipyard. See [[Your First Airship]]. |
+| **Overland** | Trains, cars, tracked vehicles and roller coasters, and horses for where the road ends. |
+| **Anchors Aweigh** | Boats on the surface, submarines in the deep, and fishing. |
+| **Final Frontier** | Titanium, rockets and the long way to the Moon and Mars. |
 
-## Other dimensions
+## Hearth and Home
+
+All of these are open from the start. See [[Home and Kitchen]].
 
 | Chapter | What it covers |
 |---|---|
-| **Through the Flames** | The Nether, reshaped: new structures, new materials, a Nether bounty board and netherite progression. |
-| **Edge of the World** | The End, reshaped: strongholds, gateways and a metal progression to the rarest alloys. |
+| **Green Acres** | Fields, orchards and pantries, then up into the mountains for cattle, cheese and winter evenings. |
+| **Kitchen Confidential** | Knives, stoves and pots, then the menu: comfort food, feasts and dishes from every corner of the world. |
+| **Cafe Corner** | Bread, cakes and cookies, with tea, coffee and herbal brews on the side. |
+| **Happy Hour** | Beer and whiskey, wine and cider, and a festival hall to share them in. |
+| **Grand Design** | Furniture and lights, roofs and timber frames, industrial chic and thousands of blocks for builders. |
+| **Off Duty** | Hobbies for slow days: the beach, photography and music. |
+| **Hedge Witchery** | Folk witchcraft: herbs, brews, rituals and the robes to match. |
+
+## Far and Away
+
+See [[Exploration]].
+
+| Chapter | What it covers |
+|---|---|
+| **Wanderlust** | The Overworld at its friendliest: villages, inns and landmarks, wild forests, flowers and the wonders of the world. |
+| **Treasure Hunters** | The Overworld at its most dangerous: ruins, dungeons, illager strongholds, sunken wrecks and ships that fell from the sky. |
+
+## Hall of Fame
+
+A trophy for every chapter you complete. Optional quests do not count, so you can finish a chapter without doing everything in it.
 
 ## How quests work
 
 - **Tasks** are things you craft, find, tame, photograph or defeat. Vanilla advancements are disabled, quests replace them.
-- **Dependencies** keep chapters coherent, but side chapters such as photography, decoration, instruments and the food chapters are open from the start.
-- **Rewards** range from useful materials and experience to random reward draws and collectible plushies. Outstanding milestones earn rarer rewards.
+- **Dependencies** keep chapters coherent, but side chapters are open from the start.
+- **Rewards** are experience plus one to three items that fit the chapter. Milestones and hard quests add a random reward draw.
+- **Plushies** exist only as quest rewards. Collect them all, your airship deserves a plushie shelf.
 - **Teams** share quest progress via FTB Teams, see [[Multiplayer]].
