@@ -33,6 +33,7 @@ Chapter: **Kitchen Confidential**.
 
 Chapters: **Anchors Aweigh** and the kitchen chapters.
 
+- The vanilla fishing rod is disabled, so fishing runs through Starcatcher. Server owners can switch the fishing minigame off.
 - The seas hold dozens of fish and stranger things of the deep. Many only bite in certain waters, at certain times or in certain weather.
 - A **fishing guide** remembers every fish you have caught, and where and when it bites.
 - **Bait matters.** Bone meal on farmland now and then turns up worms, and special bait lures particular fish.
