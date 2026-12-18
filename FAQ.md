@@ -52,7 +52,7 @@ No. The first launch sets up mods and compiles assets, which takes a while. Late
 Known issue: Create: Aeronautics has rendering problems with Iris shaders on moving vessels. Try without shaders. See [[Troubleshooting]].
 
 **Is Distant Horizons included?**
-No, not anymore. It was removed from the pack, so the RAM recommendation is 8 GB for everyone.
+Yes, but its rendering is off by default. Turn it on in the Distant Horizons settings to see far beyond your render distance. It costs RAM and CPU, so give the instance 12 GB if you enable it. See [[Performance and Settings]].
 
 **How do I update without losing my world?**
 Back up, read the changelog, update through your launcher. Details on [[Updating]].
