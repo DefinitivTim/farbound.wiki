@@ -17,7 +17,7 @@ Launchers that support `.mrpack` files, such as **Prism Launcher**, work as well
 
 ## RAM
 
-Allocate at least **8 GB** to Minecraft.
+Allocate at least **8 GB** to Minecraft, and **12 GB** if you turn on Distant Horizons (see [[Performance and Settings]]).
 
 Allocated RAM is what you give Minecraft, not what your PC has in total. Leave enough for your system: 16 GB of system RAM is a comfortable base. In the Modrinth App, find it under *Instance settings > Java and memory*.
 
