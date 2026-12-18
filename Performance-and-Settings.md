@@ -10,9 +10,17 @@ Farbound ships with a full optimization stack (Sodium, Lithium, ModernFix, C2ME 
 
 ## Shaders
 
-**Iris** is included, and the pack ships **Complementary Reimagined** and **Complementary Unbound** with Euphoria Patches, tuned for Farbound. Shaders are optional and your own choice stays when you update.
+**Iris** is included, and the pack ships **Complementary Reimagined** and **Complementary Unbound** with Euphoria Patches. Farbound adds three ready-made presets, **Low**, **Medium** and **High**. Medium is selected on a fresh install, so pick Low if your PC struggles or High if it has room to spare. Shaders are optional and your own choice stays when you update.
 
 ⚠️ **Create: Aeronautics has known rendering issues with Iris shaders.** Moving vessels (airships in flight, ships under way) may render incorrectly with some shader packs. Euphoria Patches improve compatibility with the Complementary packs, but results vary. If your vessel looks wrong in motion, try without shaders before reporting a bug.
+
+## Distant Horizons
+
+Distant Horizons draws far-away terrain at reduced detail, so you can see much further than your render distance. It is included but **off by default**. Switch it on in its settings when you want the view. The pack default is a radius of 256 chunks at medium quality.
+
+- **DH Turbo** generates distant terrain straight from the world noise.
+- **SSRD** is an add-on that handles physics contraptions for Distant Horizons.
+- Give the instance **12 GB** of RAM when you enable it. If frames drop, turn it off first or lower the radius.
 
 ## Good starting settings
 
@@ -22,7 +30,7 @@ These are starting points, not rules. Adjust to your hardware.
 |---|---|
 | Render distance | 10 to 12 chunks |
 | Simulation distance | 6 to 8 chunks. Physics vessels are CPU intensive, so this matters. |
-| Shaders | Off while you are building and testing large vehicles |
+| Shaders | Off or the Low preset while you are building and testing large vehicles |
 | Particles | Lower them if storms or busy kitchens cost you frames |
 
 ## If performance drops
