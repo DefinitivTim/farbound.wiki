@@ -13,6 +13,8 @@ Chapter: **Skyward**, in two halves:
 - **The basics of flight:** balloons and hot air burners, propellers and engines, steering wheels and throttle levers, sails, sensors for a redstone autopilot, mooring ropes and docking connectors.
 - **Ground Control:** the shipyard. Control desks with yokes, joysticks and pedals, turpentine and ion thrusters, wings, flight computers with altitude and attitude hold, recorded routes, airship stations and whole fleets on one logistics screen.
 
+**Create Propulsion 2.0** reworked the thrusters. The plume can be drawn as particles, with a shader or as a blocky voxel plume, and the tablet apps can show camera feeds. **Create Avionics** adds ComputerCraft peripherals for your flight deck.
+
 Tips:
 
 - **Start small.** A compact, well balanced ship teaches you more than a huge one.
@@ -28,7 +30,8 @@ Chapter: **Anchors Aweigh**, which also holds the fishing quests, see [[Home and
 
 ## Land
 
-- **Trains:** stations, signals, schedules and a navigator that plans routes across your network.
+- **Trains:** stations, signals, schedules and a navigator that plans routes across your network. **Loconautics** adds trains with real weight that ride the tracks as physical vehicles, driven by a Bearing Axle on your stress network. It is still in beta, so expect rough edges.
+- **Towing:** tether animals and mobs to your vehicles with physics ropes and take them along. A creature carries two ropes by default.
 - **Cars and trucks:** wheel mounts and tires up to monstrous sizes, sticky tires that grip slopes, caterpillar tracks and tunnel boring machines.
 - **Roller coasters:** real physics coasters with launches and loops.
 - **Horses:** breeds with their own strengths, gaits from walk to gallop, armor, carts, plows and seeders.
@@ -50,6 +53,7 @@ Chapter: **Broadside**.
 ## Fuel and logistics
 
 - A fuel pump with a hose fills tanks and vehicles, and the hose stays attached to flying vessels as they move.
+- **Create: Overpressure** adds pneumatic tubes for items and glide rails.
 - Hose connectors carry fluids, items and power between separate vessels, for mid-air refueling or a cargo barge.
 - Backpacks and storage that travel along on your vessels are covered in **No More Chests**.
 
