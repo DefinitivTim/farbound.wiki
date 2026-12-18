@@ -6,7 +6,7 @@ Most problems fall into one of the groups below. If yours does not, open an [iss
 
 | Problem | Status and workaround |
 |---|---|
-| **Vessels look broken or flicker with shaders** | Known issue of Create: Aeronautics with Iris on moving vessels. Try without shaders. Euphoria Patches improve compatibility with the shipped Complementary packs, but results vary. |
+| **Vessels look broken or flicker with shaders** | Known issue of Create: Aeronautics with Iris on moving vessels. Try without shaders or with the Low preset. Euphoria Patches improve compatibility with the shipped Complementary packs, but results vary. |
 
 ## There is no quest book
 
