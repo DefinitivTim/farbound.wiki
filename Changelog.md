@@ -1,3 +1,7 @@
+# Changelog
+
+All notable changes to Farbound are documented here, newest version first. Always back up your worlds before updating, see [[Installation]].
+
 ## 1.7.4 (2026-12-19)
 
 *A small patch with a round of mod updates and GPUTape switched on.*
