@@ -1,3 +1,38 @@
+## 1.7.4 (2026-12-19)
+
+*A small patch with a round of mod updates and GPUTape switched on.*
+
+### 🔧 Under the Hood
+- Afterburner ships inside the pack files instead of as a download.
+- GPUTape is active now. Before, it was shipped switched off.
+
+### ⚙️ Config Changes
+**Server**
+- Create Flight Control: the Brass Accumulator has its own submarine hull values (maximum water depth 77).
+
+**New options from updated mods**
+- Sophisticated Core: the list of disabled items is empty by default, and the old list of enabled items is gone.
+
+### 📦 Mod Shelf
+16 mods were updated.
+
+- **Amendments:** `2.3.6` → `2.3.7`
+- **Collective:** `9.2` → `9.3`
+- **Create Flight Control:** `0.9.0` → `0.9.1`
+- **DH Turbo:** `1.6.6` → `1.6.7`
+- **Diegesis:** `1.0.0-beta.27` → `1.0.0-beta.28`
+- **Fancy Toasts:** `1.6.0` → `1.6.1`
+- **Hands-On Delight:** `1.10.0` → `1.10.1`
+- **Lootr:** `1.11.38.127` → `1.11.38.128`
+- **Mezz Config:** `0.7.4` → `0.7.5`
+- **Modonomicon:** `1.123.3` → `1.123.4`
+- **Particle Effects:** `1.7.0` → `2.0.0`
+- **Reflex:** `1.2.0` → `1.2.1`
+- **Sophisticated Core:** `1.5.49.2524` → `1.5.51.2541`
+- **Sophisticated Storage:** `1.6.28.2278` → `1.6.30.2280`
+- **SuperMartijn642's Core Lib:** `1.1.28.1` → `1.1.29`
+- **Wakes:** `1.4.1` → `1.4.2`
+
 ## 1.7.3 (2026-12-18)
 
 *A patch with fresh faces, a big tune-up from Greased Gears and a long list of mod updates.*
